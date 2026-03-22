@@ -1,5 +1,5 @@
 # lc
-Line counter, made in Assembly. (AT&T syntax)
+Count the number of lines in a file.
 
 ## Getting started
 ```shell
